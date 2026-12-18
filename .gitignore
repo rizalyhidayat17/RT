@@ -1,0 +1,10 @@
+SI-RT.zip
+scratch/
+uploads/*
+!uploads/.gitkeep
+*.log
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.7.4",
+      "includeFiles": "**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/((?!assets/|uploads/|manifest\\.json|sw\\.js|template_stok_barang_macro\\.xlsm|api/index\\.php).*)",
+      "destination": "/api/index.php"
+    }
+  ]
+}
